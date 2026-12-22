@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一攻多受虫族总攻_虫族总攻设定解析_一攻多受世界观构建</title>
+<meta name="description" content="一攻多受虫族总攻专题，系统梳理虫族总攻的设定逻辑、世界观架构、角色关系与创作要点，呈现完整的虫族题材内容脉络。">
+<meta name="keywords" content="一攻多受虫族总攻,虫族总攻,一攻多受,虫族世界观,虫族设定">
+<link rel="canonical" href="https://example.com/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="一攻多受虫族总攻_虫族总攻设定解析_一攻多受世界观构建">
+<meta property="og:description" content="系统梳理虫族总攻的设定逻辑、世界观架构与角色关系，呈现一攻多受题材的完整内容脉络。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一攻多受虫族总攻",
+  "url": "https://example.com/",
+  "description": "一攻多受虫族总攻专题，系统梳理虫族总攻的设定逻辑、世界观架构、角色关系与创作要点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "一攻多受虫族总攻"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --c-primary:#4b2f7a;
+  --c-primary-2:#6d3fb0;
+  --c-accent:#e8a33d;
+  --c-accent-soft:#f6d9a8;
+  --c-ink:#1d1a24;
+  --c-ink-2:#4a4458;
+  --c-line:#ddd6e8;
+  --c-bg:#f7f5fb;
+  --c-card:#ffffff;
+  --c-teal:#2f8f83;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(75,47,122,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary-2);text-decoration:none;}
+a:hover,a:focus{color:var(--c-accent);}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--c-accent-soft);color:var(--c-ink);}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--c-ink-2);}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;color:var(--c-primary);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-primary-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(75,47,122,.35);
+}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  color:var(--c-ink-2);font-size:.94rem;font-weight:600;transition:.25s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--c-primary);color:#fff;}
+.nav-toggle{
+  display:none;border:1px solid var(--c-line);background:#fff;color:var(--c-primary);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  border:1px solid var(--c-line);border-radius:999px;
+  padding:.42rem .9rem;width:170px;font-size:.9rem;background:#fff;
+  color:var(--c-ink);transition:.25s;
+}
+.search-box input:focus{width:210px;border-color:var(--c-primary-2);outline:none;box-shadow:0 0 0 3px rgba(109,63,176,.15);}
+.search-hint{
+  position:absolute;top:100%;right:0;margin-top:.4rem;width:min(280px,80vw);
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;
+  box-shadow:var(--shadow);padding:.6rem .8rem;font-size:.85rem;color:var(--c-ink-2);
+  display:none;
+}
+.search-hint.show{display:block;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  color:#fff;
+  background:linear-gradient(120deg,#2c1a4d 0%,#4b2f7a 45%,#6d3fb0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 78% 22%,rgba(232,163,61,.35),transparent 42%),
+    radial-gradient(circle at 12% 78%,rgba(47,143,131,.30),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.5rem) 0;
+}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero p{color:rgba(255,255,255,.86);font-size:clamp(.95rem,1.4vw,1.05rem);}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;color:#f6d9a8;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--c-accent);color:#2c1a4d;}
+.btn-primary:hover{background:#ffc266;color:#2c1a4d;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+.hero-visual{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+}
+.stats div{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:.8rem .9rem;
+}
+.stats strong{display:block;font-size:1.35rem;color:#f6d9a8;line-height:1.2;}
+.stats span{font-size:.8rem;color:rgba(255,255,255,.78);}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .eyebrow{
+  font-size:.78rem;letter-spacing:2px;color:var(--c-primary-2);
+  font-weight:700;text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head p{font-size:1rem;}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(75,47,122,.05);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9b8e8;
+}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#efe9f8;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.5px;
+  color:var(--c-primary);background:#efe9fb;border-radius:999px;padding:.18rem .7rem;
+  margin-bottom:.6rem;align-self:flex-start;
+}
+.tag.teal{background:#dff3f0;color:#1f6b62;}
+.tag.gold{background:#fbeccf;color:#8a5a0d;}
+.card h3{margin-bottom:.4rem;color:var(--c-ink);}
+.card p{font-size:.92rem;margin-bottom:1rem;flex:1;}
+.card .meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  font-size:.82rem;color:#7a738c;border-top:1px dashed var(--c-line);padding-top:.7rem;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;background:transparent;border:none;
+  cursor:pointer;font-size:.82rem;color:#7a738c;padding:.2rem .45rem;border-radius:8px;
+  transition:.2s;font-family:inherit;
+}
+.act:hover{background:#f1ecfa;color:var(--c-primary);}
+.act.liked{color:#c2416a;font-weight:700;}
+.act.saved{color:var(--c-accent);font-weight:700;}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--c-primary-2);color:var(--c-primary);}
+.chip.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;}
+
+/* Feature / split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;
+}
+.split .media{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--c-line);
+}
+.split ul{margin:0;padding-left:1.1rem;}
+.split li{margin-bottom:.6rem;color:var(--c-ink-2);}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;}
+.feature-list li{
+  padding-left:1.8rem;position:relative;margin-bottom:.75rem;
+}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--c-accent);
+  box-shadow:0 0 0 4px rgba(232,163,61,.18);
+}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--c-primary-2),var(--c-teal));
+  border-radius:2px;
+}
+.timeline li{position:relative;margin-bottom:1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:#fff;border:3px solid var(--c-primary-2);
+}
+.timeline h3{margin-bottom:.25rem;}
+.timeline .year{font-size:.8rem;font-weight:700;color:var(--c-accent);letter-spacing:1px;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--c-line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;transition:.25s;
+}
+.faq-item.open{border-color:var(--c-primary-2);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--c-ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--c-primary);}
+.faq-q .plus{color:var(--c-primary-2);font-size:1.15rem;transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{font-size:.93rem;margin:0;}
+
+/* Quote / Callout */
+.callout{
+  background:linear-gradient(120deg,#efe9fb,#e6f5f2);
+  border:1px solid var(--c-line);border-left:5px solid var(--c-primary-2);
+  border-radius:14px;padding:1.4rem 1.6rem;margin:1.5rem 0;
+}
+.callout p{margin:0;color:var(--c-ink);font-weight:600;}
+
+/* Footer */
+.site-footer{
+  background:#221a34;color:#cfc7de;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;padding-bottom:2rem;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#a99fbe;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.5rem;}
+.site-footer a{color:#cfc7de;font-size:.9rem;}
+.site-footer a:hover{color:var(--c-accent);}
+.copyright{
+  padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;
+  justify-content:space-between;font-size:.82rem;color:#8d84a3;
+}
+.footer-actions{display:flex;gap:.5rem;flex-wrap:wrap;}
+.footer-actions button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  color:#e6dff2;border-radius:999px;padding:.4rem 1rem;font-size:.82rem;cursor:pointer;
+  font-family:inherit;transition:.22s;
+}
+.footer-actions button:hover{background:var(--c-accent);color:#221a34;border-color:var(--c-accent);}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2c1a4d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(29,26,36,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.92rem;}
+.modal .close{
+  float:right;border:none;background:#f1ecfa;color:var(--c-primary);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal-actions{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap;}
+.modal-actions .btn{padding:.55rem 1.2rem;font-size:.88rem;}
+.btn-solid{background:var(--c-primary);color:#fff;}
+.btn-solid:hover{background:var(--c-primary-2);color:#fff;}
+.btn-line{background:#fff;color:var(--c-primary);border-color:var(--c-line);}
+.btn-line:hover{border-color:var(--c-primary-2);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--c-primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(75,47,122,.4);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--c-primary-2);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--c-line);
+    padding:.6rem 1rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px;}
+  .search-box input{width:100px;}
+  .search-box input:focus{width:120px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;gap:1.5rem;}
+  .stats{grid-template-columns:1fr;}
+  .stats strong{font-size:1.15rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .copyright{flex-direction:column;align-items:flex-start;}
+}
+@media (max-width:480px){
+  .logo span.text{font-size:.92rem;}
+  .hero-actions .btn{width:100%;text-align:center;}
+  section{padding:2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="一攻多受虫族总攻 首页">
+      <span class="mark" aria-hidden="true">虫</span>
+      <span class="text">一攻多受虫族总攻</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">设定总览</a></li>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#chars">角色矩阵</a></li>
+        <li><a href="#works">作品档案</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于专题</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索关键词" aria-label="站内搜索" autocomplete="off">
+      <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">虫族 · 总攻 · 世界观</span>
+        <h1 id="heroTitle">一攻多受虫族总攻：从设定骨架到叙事张力的完整解析</h1>
+        <p>一攻多受虫族总攻并非单一的题材标签，而是一套自洽的世界观工程。它由虫族母巢的等级秩序、总攻者的绝对控制力、受方群体的差异化性格共同构成，最终服务于情感关系与权力结构的双重叙事。本专题围绕这一核心命题，拆解其设定逻辑、角色方法与作品脉络。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#world">进入世界观解析</a>
+          <a class="btn btn-ghost" href="#works">浏览作品档案</a>
+        </div>
+        <div class="stats" aria-label="专题数据">
+          <div><strong>7</strong><span>核心设定模块</span></div>
+          <div><strong>24</strong><span>经典人物原型</span></div>
+          <div><strong>12</strong><span>年题材演变脉络</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="紫色星云背景下的虫族总攻世界观视觉概念图" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Section 01 · 设定总览</span>
+        <h2 id="introTitle">一攻多受虫族总攻的四个基本支柱</h2>
+        <p>理解这一题材，需要先厘清它与其他多角关系模式的根本差异。虫族总攻的特殊性在于：关系的起点不是情感博弈，而是物种秩序；权力的来源不是社会地位，而是生物本能与巢穴规则。以下四个支柱，构成了绝大多数一攻多受虫族总攻作品共享的底层共识。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="象征虫族母巢等级的科幻星图插画" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">支柱一 · 等级秩序</span>
+            <h3>巢穴等级决定关系走向</h3>
+            <p>虫族总攻的核心权力来自巢穴等级。总攻位于食物链与指挥链的双重顶端，他对受方的支配具有生理与仪式上的双重合法性。设定中常见的等级标记、信息素浓度梯度、筑巢权分配，都是为了把这种支配写得更具体、更可感。等级秩序越清晰，后续的情感反转才越有力度。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="深空星云下的多族共生概念插画" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag teal">支柱二 · 群体分工</span>
+            <h3>受方群体的功能差异化</h3>
+            <p>一攻多受的“多受”并不等于角色堆叠。成熟的一攻多受虫族总攻设定会给每个受方分配独立职责：巡巢者负责警戒，采食者负责资源，卵护者负责繁衍协调，外联者负责与人类或其他族群的沟通。职责差异带来性格差异，性格差异带来戏剧冲突，这是避免角色同质化的关键手法。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="代表虫族总攻情感张力的紫色星云概念图" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag gold">支柱三 · 情感张力</span>
+            <h3>从服从到自愿的转变弧线</h3>
+            <p>虫族总攻题材的动人之处，在于支配关系逐渐被情感消解的过程。总攻最初的绝对自信，会在某个受方出现反常举动时被轻微动摇；而受方群体内部的竞争、协作与互相担保，也会反过来重构总攻的行为逻辑。这条“服从—质疑—自愿”的弧线，是评价作品成熟度的直接标尺。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=800&q=70" alt="虫族总攻题材中巢穴空间结构的建筑概念图" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">支柱四 · 空间叙事</span>
+            <h3>巢穴空间的叙事功能</h3>
+            <p>巢穴不是背景板，而是一攻多受虫族总攻中最重要的叙事装置。主巢、育室、通道、边界四个区域对应四种叙事功能：主巢承担权力展示，育室承担亲密度递进，通道承担信息交换与误会，边界承担外部威胁与抉择。空间分区越明确，群像调度就越从容。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- World -->
+  <section id="world" aria-labelledby="worldTitle" style="background:#fff;border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Section 02 · 世界观</span>
+        <h2 id="worldTitle">虫族总攻世界观的构建方法</h2>
+        <p>一攻多受虫族总攻能否立住，取决于世界观的自洽程度。一个可靠的做法，是先确定生态，再确定制度，最后确定语言与文化，三层依次向下收敛，避免一开始就陷入细节泥潭。</p>
+      </div>
+
+      <div class="split">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=70" alt="以紫色与青色为主的虫族世界观生态层次示意图" loading="lazy" width="900" height="620">
+        </div>
+        <div>
+          <h3>生态层：先回答虫族吃什么、住在哪</h3>
+          <p>虫族总攻的世界观往往从资源结构开始。常见设定包括地热营养层、共生菌田、废弃城市地窖等。资源决定迁徙路线，迁徙路线决定领地边界，领地边界决定与其他族群的冲突频率。当这些要素稳定下来后，巢穴的规模、人口与兵种配置就有了自然上限，故事也就有了真实的地缘背景。</p>
+          <h3>制度层：用三条规则把秩序写死</h3>
+          <p>一攻多受虫族总攻的制度设计，通常只需要三条不可动摇的规则：其一，巢穴指令必须被记录；其二，总攻的更替需要全体核心成员见证；其三，跨巢通婚与战争需要额外授权。三条规则覆盖了绝大多数情节冲突的边界条件，后续补充都只是细化。</p>
+          <ul class="feature-list">
+            <li>指令记录制：让每次权力使用都可追溯，避免设定失衡</li>
+            <li>见证更替制：为权力交接与情感抉择提供仪式场景</li>
+            <li>跨巢授权制：为外部势力和政治线留出接口</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <p>提示：写一攻多受虫族总攻时，不要急于展示总攻有多强，而应优先展示规则的边界在哪里。边界的清晰度，才是权力可信度的来源。</p>
+      </div>
+
+      <h3>语言与文化层：让虫族“说自己的话”</h3>
+      <p>虫族总攻题材的语言风格，直接影响读者的代入速度。常见的做法是用信息素、振动频率、巢穴方位等词替代人类的情感词汇：不说“心动”，说“巢位标记开始偏移”；不说“愤怒”，说“背部甲壳的共鸣频率升高”。这种表达方式让世界观的生物学基础贯穿全文，也让受方群体内部的细微情绪差异有了可描写的抓手。与此同时，文化层面应当保留至少一项人类能够共情的仪式，例如集体守夜或新旧巢主交替的共食，让读者在陌生的物种秩序中找到情感落点。</p>
+    </div>
+  </section>
+
+  <!-- Characters -->
+  <section id="chars" aria-labelledby="charsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Section 03 · 角色矩阵</span>
+        <h2 id="charsTitle">一攻多受虫族总攻的角色配置与互动模式</h2>
+        <p>群像的关键不是数量，而是关系网中每个节点的不可替代性。以下角色原型在一攻多受虫族总攻作品中反复出现，各自承担不同叙事功能，可组合成完整阵容。</p>
+      </div>
+
+      <div class="chips" id="charChips" role="tablist" aria-label="角色原型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部原型</button>
+        <button class="chip" data-filter="core" role="tab" aria-selected="false">核心受方</button>
+        <button class="chip" data-filter="rival" role="tab" aria-selected="false">竞争与对立</button>
+        <button class="chip" data-filter="outer" role="tab" aria-selected="false">外围与变量</button>
+      </div>
+
+      <div class="grid grid-3" id="charGrid">
+        <article class="card" data-cat="core">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70" alt="虫族总攻身边主巢守卫者的角色概念插画" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">核心受方</span>
+            <h3>主巢守卫者</h3>
+            <p>最接近总攻的受方，负责主巢安全与指令传达。性格多沉稳克制，是最先察觉总攻情绪波动的人。其叙事功能是“情绪的第一发现者”，也是总攻自我认知的镜子。</p>
+            <div class="meta">
+              <button class="act like-btn" aria-label="点赞角色原型">♥ <span>128</span></button>
+              <button class="act save-btn" aria-label="收藏角色原型">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="core">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=800&q=70" alt="负责采食与资源调配的虫族受方角色概念插画" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">核心受方</span>
+            <h3>采食调度者</h3>
+            <p>掌握巢穴资源分配，性格务实而锋利。与守卫者天然存在资源优先级的分歧，这种分歧为群像提供了稳定的日常冲突来源，也让总攻的裁决变得具体可写。</p>
+            <div class="meta">
+              <button class="act like-btn" aria-label="点赞角色原型">♥ <span>96</span></button>
+              <button class="act save-btn" aria-label="收藏角色原型">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="core">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="负责育室与新生代照料的虫族受方角色插画" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">核心受方</span>
+            <h3>育室照护者</h3>
+            <p>长期驻守育室，对生命节律极为敏感。这类角色承担情感温度的调节功能，在紧张情节之后提供喘息空间，也常在关键时刻以直觉判断打破僵局。</p>
+            <div class="meta">
+              <button class="act like-btn" aria-label="点赞角色原型">♥ <span>154</span></button>
+              <button class="act save-btn" aria-label="收藏角色原型">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rival">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=800&q=70" alt="挑战总攻权威的副巢竞争者角色概念图" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag teal">竞争与对立</span>
+            <h3>副巢竞争者</h3>
+            <p>来自同级或次级巢穴，具备独立指挥能力。他并不满足于顺从，而是在规则允许的范围内反复试探总攻的判断标准，是推动总攻成长的主要外部压力。</p>
+            <div class="meta">
+              <button class="act like-btn" aria-label="点赞角色原型">♥ <span>81</span></button>
+              <button class="act save-btn" aria-label="收藏角色原型">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rival">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="人类联络官与虫族总攻对峙的场景概念图" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag teal">竞争与对立</span>
+            <h3>人类联络官</h3>
+            <p>以翻译与谈判身份进入巢穴，天然携带外部世界的价值观。其存在让虫族总攻的规则接受“他者”审视，也让受方群体第一次意识到自身处境的特殊性。</p>
+            <div class="meta">
+              <button class="act like-btn" aria-label="点赞角色原型">♥ <span>112</span></button>
+              <button class="act save-btn" aria-label="收藏角色原型">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="outer">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="来自边界地带的流浪虫族访客角色插画" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag gold">外围与变量</span>
+            <h3>边界流浪者</h3>
+            <p>不属于任何巢穴，携带未被记录的习性。这类角色的作用是把不可控变量引入封闭系统，迫使总攻在既定规则之外做出选择，往往是故事转折的触发点。</p>
+            <div class="meta">
+              <button class="act like-btn" aria-label="点赞角色原型">♥ <span>67</span></button>
+              <button class="act save-btn" aria-label="收藏角色原型">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="worksTitle" style="background:#fff;border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Section 04 · 作品档案</span>
+        <h2 id="worksTitle">一攻多受虫族总攻作品的演变脉络</h2>
+        <p>从早期以设定展示为主，到中期强调群体互动，再到近期转向个体选择与制度反思，一攻多受虫族总攻题材经历了清晰的演化路径。以下节点梳理了这一类型在叙事重心上的迁移。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="year">2014 — 2016</span>
+          <h3>设定展示期</h3>
+          <p>这一阶段的作品把重心放在虫族总攻的生理结构与巢穴制度上，情节服务于设定说明。受方角色数量多但功能单一，主要用来印证总攻的权威。优点是世界观扎实，不足是情感线薄弱。</p>
+        </li>
+        <li>
+          <span class="year">2017 — 2019</span>
+          <h3>群像分化期</h3>
+          <p>受方开始出现明确的职责分工与性格差异，一攻多受的关系开始具备可讨论的结构。作品普遍加入内部冲突线，总攻不再是单向发号施令，而是需要在多方意见之间权衡。</p>
+        </li>
+        <li>
+          <span class="year">2020 — 2022</span>
+          <h3>外部介入期</h3>
+          <p>人类联络官、观察者、谈判代表等角色大量进入，虫族总攻的世界观被迫与外部体系对话。这一阶段的突出特点是“边界”概念被频繁使用，作品中围绕迁徙权、领地认同的讨论明显增多。</p>
+        </li>
+        <li>
+          <span class="year">2023 — 2026</span>
+          <h3>制度反思期</h3>
+          <p>近年的作品更多把目光投向规则本身：总攻的指令是否总是正确，见证制是否真的公平，受方的服从中有多少是自愿。一攻多受虫族总攻由此从关系题材升级为制度题材，讨论空间被显著拓宽。</p>
+        </li>
+      </ol>
+
+      <div class="callout">
+        <p>类型观察：一攻多受虫族总攻的成熟标志，是读者开始讨论“规则该不该改”，而不是只讨论“谁更配得上总攻”。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reading list -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Section 05 · 专题说明</span>
+        <h2 id="aboutTitle">专题定位与阅读建议</h2>
+        <p>本站围绕“一攻多受虫族总攻”持续更新设定解析与作品观察，内容覆盖世界观构建、角色设计、叙事结构与方法论四个方向，面向创作者与深度读者。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">方法</span>
+            <h3>先定边界，再写关系</h3>
+            <p>一攻多受虫族总攻的写作顺序建议为：资源与领地边界 → 巢穴规则 → 受方职责 → 情感弧线。顺序反过来容易导致后期设定失守，读者一旦发现规则随情节需要而变，代入感会迅速下降。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag teal">观察</span>
+            <h3>群像的密度控制</h3>
+            <p>受方数量控制在四到六人时，每位角色都有足够的展示篇幅。超过七人后，作者往往需要用省略交待来压缩描写，角色容易退化为功能符号。判断标准很简单：如果某个受方删掉之后剧情完全不受影响，这个角色的存在就值得重新考虑。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag gold">语言</span>
+            <h3>生理描写与情感描写的比例</h3>
+            <p>虫族总攻的生理设定数量繁多，但不必全部展开。建议在主线中只保留与情节相关的三到五项生理特征，其余放在侧写或环境细节中带过。这样做既保持了物种的真实感，也避免了信息密度过高造成阅读疲劳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">进阶</span>
+            <h3>让受方拥有否决权</h3>
+            <p>成熟的一攻多受虫族总攻设定，应当至少给受方群体留出一项集体否决机制。否决权的存在并不削弱总攻，反而让每一次命令的执行都带有被认可的分量。这是从支配叙事走向共识叙事的关键一步。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--c-line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Section 06 · 常见问题</span>
+        <h2 id="faqTitle">关于一攻多受虫族总攻的问答</h2>
+        <p>以下问题来自读者与创作者的反复提问，答案基于本专题的设定方法整理。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一攻多受虫族总攻和普通多角关系的区别是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>核心区别在于权力合法性来源。普通多角关系依赖情感选择与社交博弈，而一攻多受虫族总攻的支配结构由物种等级与巢穴制度预先设定，情感线的展开实际上是对这套既定秩序的重新协商。因此这类题材天然带有制度讨论的色彩。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">受方数量多少比较合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>四到六人是较为稳妥的区间。这个数量既能体现群像层次，又能保证每个角色获得独立的展开篇幅。若超过七人，建议将部分角色合并为同一职责下的不同个性分支，以降低调度难度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">总攻是否必须保持绝对强势？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必，也不宜。绝对强势会让叙事失去张力。一个更有效的做法是让总攻在制度层面保持权威，而在判断层面保留被说服的可能。权威与判断之间的落差，正是这类题材最稳定的戏剧张力来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在设定中避免受方角色同质化？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>为每位受方分配不同的信息获取方式与决策偏好。例如守卫者依赖现场观察，调度者依赖数据统计，照护者依赖直觉与节律感知。信息渠道不同，对同一事件的判断就会产生自然分歧，角色差异也随之成立。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">巢穴空间描写有什么技巧？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议固定四个区域的名称与功能，并在全文中保持一致：主巢用于权力场景，育室用于亲密场景，通道用于信息交换与误会，边界用于外部威胁与抉择。空间与功能的稳定对应，能大幅提升读者的空间记忆效率。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一攻多受虫族总攻</h3>
+        <p>专注虫族总攻题材的设定解析与作品观察，持续更新世界观构建方法、角色设计思路与类型演变解读。内容面向创作者与深度读者，强调设定自洽与叙事可信。</p>
+      </div>
+      <div>
+        <h3>专题导航</h3>
+        <ul>
+          <li><a href="#intro">设定总览</a></li>
+          <li><a href="#world">世界观构建</a></li>
+          <li><a href="#chars">角色矩阵</a></li>
+          <li><a href="#works">作品档案</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li><a href="#intro">虫族总攻</a></li>
+          <li><a href="#world">虫族世界观设定</a></li>
+          <li><a href="#chars">一攻多受角色配置</a></li>
+          <li><a href="#works">虫族群像叙事</a></li>
+          <li><a href="#about">巢穴制度解析</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 一攻多受虫族总攻专题 · 内容持续更新中</span>
+      <div class="footer-actions">
+        <button id="copyLinkBtn" type="button">复制本页链接</button>
+        <button id="shareBtn" type="button">分享专题</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" id="shareClose" aria-label="关闭弹窗">×</button>
+    <h3 id="shareTitle">分享一攻多受虫族总攻专题</h3>
+    <p>将本页推荐给同样关注虫族总攻题材的朋友，一起讨论世界观与角色设定。</p>
+    <div class="modal-actions">
+      <button class="btn btn-solid" id="shareCopy" type="button">复制链接</button>
+      <button class="btn btn-line" id="shareCancel" type="button">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Search */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var keywordsDB = [
+    {k:'虫族总攻', t:'设定总览', href:'#intro'},
+    {k:'一攻多受', t:'角色矩阵', href:'#chars'},
+    {k:' worldview', t:'世界观', href:'#world'},
+    {k:'世界观', t:'世界观构建方法', href:'#world'},
+    {k:'角色', t:'角色原型与互动模式', href:'#chars'},
+    {k:'作品', t:'作品档案与演变脉络', href:'#works'},
+    {k:'巢穴', t:'巢穴制度解析', href:'#about'},
+    {k:'FAQ', t:'常见问题', href:'#faq'}
+  ];
+  function renderHint(q){
+    q = q.trim();
+    if(!q){ searchHint.classList.remove('show'); return; }
+    var hits = keywordsDB.filter(function(item){
+      return item.k.indexOf(q) > -1 || item.t.indexOf(q) > -1;
+    });
+    if(hits.length === 0){
+      searchHint.innerHTML = '未找到与“' + q.replace(/</g,'&lt;') + '”相关的内容，试试：虫族总攻、世界观、角色';
+    }else{
+      searchHint.innerHTML = hits.slice(0,4).map(function(h){
+        return '<a href="' + h.href + '">' + h.t + '</a>';
+      }).join(' · ');
+    }
+    searchHint.classList.add('show');
+  }
+  searchInput.addEventListener('input', function(e){ renderHint(e.target.value); });
+  searchInput.addEventListener('focus', function(){ if(searchInput.value) renderHint(searchInput.value); });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) searchHint.classList.remove('show');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var v = searchInput.value.trim();
+      if(!v) return;
+      var hit = keywordsDB.find(function(h){ return h.k.indexOf(v) > -1 || h.t.indexOf(v) > -1; });
+      if(hit){
+        document.querySelector(hit.href).scrollIntoView({behavior:'smooth'});
+        showToast('已定位到：' + hit.t);
+      }else{
+        showToast('暂无相关内容，请尝试其他关键词');
+      }
+    }
+  });
+
+  /* Filter chips */
+  var chips = document.querySelectorAll('#charChips .chip');
+  var charCards = document.querySelectorAll('#charGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.getAttribute('data-filter');
+      charCards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* Like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('已喜欢这个角色原型');
+      }
+    });
+  });
+
+  /* Save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.innerHTML = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.innerHTML = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Copy link */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+  document.getElementById('shareCopy').addEventListener('click', function(){
+    copyLink();
+    closeShare();
+  });
+
+  /* Share modal */
+  var shareModal = document.getElementById('shareModal');
+  function openShare(){ shareModal.classList.add('show'); }
+  function closeShare(){ shareModal.classList.remove('show'); }
+  document.getElementById('shareBtn').addEventListener('click', openShare);
+  document.getElementById('shareClose').addEventListener('click', closeShare);
+  document.getElementById('shareCancel').addEventListener('click', closeShare);
+  shareModal.addEventListener('click', function(e){ if(e.target === shareModal) closeShare(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeShare(); });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
